@@ -29,7 +29,7 @@
 
 <body class="board">
   <!-- HTML for the box -->
-  <div class="box">?</div>
+  <div class="box">0</div>
 
   <script>
     (function () {
@@ -83,7 +83,7 @@
        * If the box drifts off the screen, turn it around!
        */
       function update() {
-        moveBoxTo(positionX); // Moves box to x-position 200
+         moveBoxTo(positionX); // Moves box to x-position 200
         positionX += speed;
         positionX = positionX + speed;
         if (positionX > boardWidth) {
@@ -103,10 +103,11 @@
        * - increase the speed
        * - move the box to the left side of the screen.
        */
-      function handleBoxClick(speed = 3 * points + 10;) {
+      function handleBoxClick() {
         poistionX = 0;
         changeBoxText(points);
-
+        points = points + 1;
+        speed = 3 * points + 10;
 
       }
 
