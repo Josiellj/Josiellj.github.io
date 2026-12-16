@@ -27,7 +27,7 @@ var init = function (window) {
 
         // TODO 2 : Create a function that draws a circle 
         function drawCircle () {
-        var circle = draw.randomCircleInArea(canvas, true, true, "#999", 2);
+        var circle = draw.randomCircleInArea(canvas, true, true, "#d17a7a", 2);
         physikz.addRandomVelocity(circle, canvas, 5, 5);
         view.addChild(circle);
         circles.push(circle);
@@ -43,7 +43,7 @@ var init = function (window) {
 
 
         // TODO 7 : Use a loop to create multiple circles
-        for (var circle = 0; circles.length < 50; circle++) {
+        for (var circle = 0; circles.length < 100; circle++) {
             drawCircle();
         }
 
@@ -73,9 +73,9 @@ var init = function (window) {
           //game.checkCirclePosition(circles[2]);
           //game.checkCirclePosition(circles[3]);
           //game.checkCirclePosition(circles[4]);
-          
+        
             // TODO 8 / TODO 9 : Iterate over the array
-           for (var circles = 0; circles < circles.length; circles++) {
+           for (var i = 0; i < circles.length; i++) {
             physikz.updatePosition(circles[i]);
             game.checkCirclePosition(circles[i]);
            }
