@@ -43,7 +43,7 @@ var init = function (window) {
 
 
         // TODO 7 : Use a loop to create multiple circles
-        for (var circle = 0; circles.length < 100; circle++) {
+        for (var i = 0; i < 100; i++) {
             drawCircle();
         }
 
@@ -102,6 +102,8 @@ var init = function (window) {
             } else if (circle,y > canvas.height) {
                 circle.y = 0;
             }
+            var rightEdge = circle.x + circle.radius;
+
             // YOUR TODO 6 CODE ENDS HERE //////////////////////////
         }
         
